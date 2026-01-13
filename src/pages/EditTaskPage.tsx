@@ -21,7 +21,7 @@ const EditTaskPage: React.FC = () => {
   const [isLoading, setIsLoading] = useState<boolean>(false);
 
   useEffect(() => {
-    fetch(`${process.env.REACT_APP_API_URL}/api/tasks/${id}`, {
+    fetch(`${process.env.REACT_APP_API_URL}/tasks/${id}`, {
       headers: {
         Authorization: `Bearer ${userCtx.token}`,
       },
@@ -52,7 +52,7 @@ const EditTaskPage: React.FC = () => {
       return;
     }
 
-    fetch(`${process.env.REACT_APP_API_URL}/api/tasks/${id}`, {
+    fetch(`${process.env.REACT_APP_API_URL}/tasks/${id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",

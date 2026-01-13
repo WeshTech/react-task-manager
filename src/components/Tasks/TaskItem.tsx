@@ -45,7 +45,7 @@ const TaskItem: React.FC<Props> = ({ task }) => {
   }
 
   const deleteHandler = () => {
-    fetch(`${process.env.REACT_APP_API_URL}/api/tasks/${task.id}`, {
+    fetch(`${process.env.REACT_APP_API_URL}/tasks/${task.id}`, {
       method: "DELETE",
       headers: {
         Authorization: `Bearer ${userCtx.token}`,

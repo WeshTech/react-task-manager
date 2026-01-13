@@ -15,14 +15,11 @@ const TaskGrid = () => {
   const completedDropRef = useCreateDropRef(TaskStatus.Completed);
 
   useEffect(() => {
-    fetch(
-      `${process.env.REACT_APP_API_URL}/api/tasks/user/${userCtx.user?.id}`,
-      {
-        headers: {
-          Authorization: `Bearer ${userCtx.token}`,
-        },
-      }
-    )
+    fetch(`${process.env.REACT_APP_API_URL}/tasks/user/${userCtx.user?.id}`, {
+      headers: {
+        Authorization: `Bearer ${userCtx.token}`,
+      },
+    })
       .then(async (res) => {
         const data = await res.json();
         console.log(data);

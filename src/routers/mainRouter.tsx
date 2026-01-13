@@ -32,14 +32,19 @@ export const createRouter = (
         },
         {
           path: "tasks",
+          // element: <TasksPage />,
+
           element: protectRoute(<TasksPage />),
         },
         {
           path: "create-task",
+          // element: <CreateTaskPage />,
+
           element: protectRoute(<CreateTaskPage />),
         },
         {
           path: "edit-task/:id",
+          // element: <EditTaskPage />,
           element: protectRoute(<EditTaskPage />),
         },
       ],

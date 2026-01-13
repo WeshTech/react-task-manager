@@ -29,16 +29,13 @@ const LoginPage: React.FC = () => {
     };
 
     try {
-      const res = await fetch(
-        `${process.env.REACT_APP_API_URL}/api/users/login`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify(item),
-        }
-      );
+      const res = await fetch(`${process.env.REACT_APP_API_URL}/auth/login`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(item),
+      });
 
       if (res.ok) {
         type ResponeType = { token: string; user: User };
@@ -57,6 +54,9 @@ const LoginPage: React.FC = () => {
     setPassword("");
     setIsLoading(false);
   };
+  // const onClickHandler = () => {
+  //   navigate("/tasks");
+  // };
 
   return (
     <form className="w-full flex flex-col items-center p-3 gap-2">
