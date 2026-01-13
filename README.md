@@ -15,7 +15,7 @@ This is a task manager app that allows you to set your tasks and manage them acc
 
 The project is built using **React.js** for the front end client side and styled using **TailwindCSS**.
 
-The API is built using **C#** & **ASP.NET**.
+The API is built using **NestJS** & **PostgreSQL**.
 
 #### Additional libraries
 
