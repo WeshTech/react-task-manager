@@ -26,7 +26,7 @@ The drag and drop feature was implemented using `react-dnd` and the toasts that 
 1. Clone the repository
 
 ```
-git clone https://github.com/Ghaadyy/task-manager-react
+git clone https://github.com/WeshTech/react-task-manager.git
 ```
 
 2. Install all the dependencies
